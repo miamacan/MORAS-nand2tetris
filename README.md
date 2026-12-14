@@ -25,6 +25,7 @@ preko asemblera, do programa pisanih u jeziku višeg reda.
 | `zadaca_1/` | logički izrazi i sklopovi (HDL), dokazi u Coqu, uključujući model ALU-a |
 | `zadaca_2/` | čipovi `IsPalindrome`, `RAM512`, `TwosCompl` i program u Hack asembleru |
 | `zadaca_3/` | asembler za Hack u Pythonu s makro naredbama |
+| `zadaca_4/` | prevoditelj VM koda u Pythonu i primjeri VM programa (binarno pretraživanje, dijeljenje, ostatak, minimum, Lucasovi brojevi) |
 | `Zadaća_5/` | Jack programi: QuickSort, klasa `Vint` i crtanje grafa funkcije |
 | `Mia Macan - projekt Standardna biblioteka/` | strukture podataka u jeziku Jack |
 
@@ -56,4 +57,5 @@ datoteke i `Main.jack` s primjerom korištenja.
 - **HDL:** otvoriti `.hdl` datoteku u Hardware Simulatoru.
 - **Asembler:** učitati `.asm` datoteku u CPU Emulator (datoteke s makro naredbama prvo treba prevesti asemblerom iz `zadaca_3/`).
 - **Jack:** prevesti mapu pomoću `JackCompiler`, zatim je učitati u VM Emulator.
+- **VM:** `.vm` datoteke iz `zadaca_4/` prevode se pomoću `VMparser.py`.
 - **Coq:** otvoriti `.v` datoteku u CoqIDE-u.
